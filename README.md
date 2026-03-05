@@ -1,2 +1,8 @@
-# instagram-like-bot-selenium
-Python automation bot using Selenium to log into Instagram and automatically like the latest post from a target profile.
+cat >> README.md << 'EOF'
+
+## Setup (Ubuntu)
+
+1) Create venv
+```bash
+python3 -m venv venv
+source venv/bin/activate
